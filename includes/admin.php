@@ -36,7 +36,7 @@ function promo_spark_render_page() {
     <div>
         <h1>Promo Spark</h1>
         <div>
-            <form action="post" action="options.php">
+            <form method="post" action="options.php">
                 <?php settings_fields('promo_spark'); ?>
                 <h2>Treść</h2>
                 <table>

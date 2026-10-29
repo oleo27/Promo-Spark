@@ -38,3 +38,4 @@ function promo_spark_get_settings() {
 }
 
 require_once __DIR__.'/includes/admin.php';
+require_once __DIR__.'/includes/frontend.php';
