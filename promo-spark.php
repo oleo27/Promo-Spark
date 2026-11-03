@@ -23,7 +23,7 @@ function promo_spark_defaults() {
         'image_id' => 0,
         'bg_color' => '#1b2230',
         'text_color' => '#ffffff',
-        'btn_color' => '#0049a3',
+        'btn_color' => '#1f6fe0',
         'delay' => 3,
         'once' => 1,
     );
