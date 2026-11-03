@@ -9,8 +9,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PROMO_SPARK_URL', plugin_dir_url(
-    __FILE__));
+define( 'PROMO_SPARK_URL', plugin_dir_url(__FILE__));
 
 define( 'PROMO_SPARK_VERSION', '1.0');
 
@@ -32,8 +31,8 @@ function promo_spark_defaults() {
 
 function promo_spark_get_settings() {
     return wp_parse_args(
-        get_option('promo_spark_settings', array()
-        ), promo_spark_defaults()
+        get_option('promo_spark_settings', array()), 
+        promo_spark_defaults()
     );
 }
 
