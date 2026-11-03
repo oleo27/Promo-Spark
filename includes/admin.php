@@ -27,7 +27,7 @@ function promo_spark_admin_assets($hook) {
     if('toplevel_page_promo-spark' !== $hook){
         return;
     }
-    wp_enqueue_style( 'promo-spark-admin', PROMO_SPARK_URL . 'assets/admin.css', array(), PROMO_SPARK_VERSION );
+    wp_enqueue_style( 'promo-spark-admin', PROMO_SPARK_URL . 'assets/css/admin.css', array(), PROMO_SPARK_VERSION );
 }
 
 function promo_spark_render_page() {
