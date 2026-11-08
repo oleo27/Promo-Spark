@@ -65,3 +65,11 @@
         max-width: 100%;
     }
 }
+
+.promo-spark-admin__preview img {
+    display: block;
+    max-width: 300px;
+    height: auto;
+    margin-bottom: 12px;
+    border-radius: 6px;
+}

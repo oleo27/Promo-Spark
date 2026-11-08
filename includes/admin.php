@@ -27,7 +27,9 @@ function promo_spark_admin_assets($hook) {
     if('toplevel_page_promo-spark' !== $hook){
         return;
     }
+    wp_enqueue_media();
     wp_enqueue_style( 'promo-spark-admin', PROMO_SPARK_URL . 'assets/css/admin.css', array(), PROMO_SPARK_VERSION );
+    wp_enqueue_script( 'promo-spark-admin', PROMO_SPARK_URL . 'assets/js/admin.js', array(), PROMO_SPARK_VERSION, true );
 }
 
 function promo_spark_render_page() {
@@ -75,6 +77,24 @@ function promo_spark_render_page() {
                     </th>
                     <td>
                         <input type="url" name="promo_spark_settings[button_url]" value="<?php echo esc_attr($s['button_url'])?>">
+                    </td>
+                </tr>
+            </table>
+            <h2>Zdjęcie</h2>
+            <table class="form-table">
+                <tr>
+                    <th>Zdjęcie</th>
+                    <td>
+                        <div id="ps-image-preview" class="promo-spark-admin__preview">
+                            <?php
+                            if ($s['image_id']) {
+                                echo wp_get_attachment_image($s['image_id'], 'medium');
+                            }
+                            ?>
+                        </div>
+                        <input type="hidden" id="ps-image-id" name="promo_spark_settings[image_id]" value="<?php echo esc_attr($s['image_id']); ?>">
+                        <button type="button" class="button" id="ps-image-select">Wybierz zdjęcie</button>
+                        <button type="button" class="button" id="ps-image-remove">Usuń zdjęcie</button>
                     </td>
                 </tr>
             </table>
