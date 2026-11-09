@@ -41,3 +41,5 @@
         preview.innerHTML = '';
     });
 })();
+
+jQuery('.promo-spark-color').wpColorPicker();

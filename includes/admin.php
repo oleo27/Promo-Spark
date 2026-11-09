@@ -28,8 +28,9 @@ function promo_spark_admin_assets($hook) {
         return;
     }
     wp_enqueue_media();
+    wp_enqueue_style( 'wp-color-picker' );
     wp_enqueue_style( 'promo-spark-admin', PROMO_SPARK_URL . 'assets/css/admin.css', array(), PROMO_SPARK_VERSION );
-    wp_enqueue_script( 'promo-spark-admin', PROMO_SPARK_URL . 'assets/js/admin.js', array(), PROMO_SPARK_VERSION, true );
+    wp_enqueue_script( 'promo-spark-admin', PROMO_SPARK_URL . 'assets/js/admin.js', array( 'wp-color-picker' ), PROMO_SPARK_VERSION, true );
 }
 
 function promo_spark_render_page() {
@@ -105,7 +106,7 @@ function promo_spark_render_page() {
                         <label for="bg_color">Kolor tła</label>
                     </th>
                     <td>
-                        <input type="text" name="promo_spark_settings[bg_color]" value="<?php echo esc_attr($s['bg_color'])?>">
+                        <input type="text" class="promo-spark-color" data-default-color="<?php echo esc_attr(promo_spark_defaults()['bg_color']); ?>" name="promo_spark_settings[bg_color]" value="<?php echo esc_attr($s['bg_color'])?>">
                     </td>
                 </tr>
                 <tr>
@@ -113,7 +114,7 @@ function promo_spark_render_page() {
                         <label for="text_color">Kolor tekstu</label>
                     </th>
                     <td>
-                        <input type="text" name="promo_spark_settings[text_color]" value="<?php echo esc_attr($s['text_color'])?>">
+                        <input type="text" class="promo-spark-color" data-default-color="<?php echo esc_attr(promo_spark_defaults()['text_color']); ?>" name="promo_spark_settings[text_color]" value="<?php echo esc_attr($s['text_color'])?>">
                     </td>
                 </tr>
                 <tr>
@@ -121,7 +122,7 @@ function promo_spark_render_page() {
                         <label for="btn_color">Kolor przycisku</label>
                     </th>
                     <td>
-                        <input type="text" name="promo_spark_settings[btn_color]" value="<?php echo esc_attr($s['btn_color'])?>">
+                        <input type="text" class="promo-spark-color" data-default-color="<?php echo esc_attr(promo_spark_defaults()['btn_color']); ?>" name="promo_spark_settings[btn_color]" value="<?php echo esc_attr($s['btn_color'])?>">
                     </td>
                 </tr>
             </table>
