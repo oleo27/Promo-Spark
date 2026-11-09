@@ -59,56 +59,6 @@
 	object-fit: cover;
 }
 
-.promo-spark__media--placeholder {
-	position: relative;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	overflow: hidden;
-	background: #285a96;
-}
-
-.promo-spark__media--placeholder::before {
-	content: "";
-	position: absolute;
-	top: -58%;
-	left: -23%;
-	width: 73%;
-	aspect-ratio: 1;
-	background: #2f68a8;
-	border-radius: 50%;
-}
-
-.promo-spark__media--placeholder::after {
-	content: "";
-	position: absolute;
-	top: 0;
-	right: 0;
-	bottom: 0;
-	width: 45%;
-	background: #fff;
-	border-top-left-radius: 60px;
-}
-
-.promo-spark__placeholder {
-	position: relative;
-	z-index: 1;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 12px;
-}
-
-.promo-spark__placeholder-label {
-	padding: 6px 16px;
-	font-size: 0.8rem;
-	font-weight: 700;
-	color: var(--ps-text);
-	white-space: nowrap;
-	background: var(--ps-bg);
-	border-radius: 999px;
-}
-
 .promo-spark__content {
 	display: flex;
 	flex-direction: column;
